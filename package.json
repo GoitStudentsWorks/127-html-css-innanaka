@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/code-the-future/",
+    "build": "vite build --base=/127-html-css-innanaka/",
     "preview": "vite preview"
   },
   "devDependencies": {
